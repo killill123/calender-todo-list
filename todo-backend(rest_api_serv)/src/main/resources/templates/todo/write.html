@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="/todo/write" method="post">
+    <label>
+        <p>할일을 입력</p>
+        <input name="title">
+    </label>
+
+    <label>
+        <p>1~10까지 중요도를 설정</p>
+    <input name="importance" type="number" max="10" min="1">
+    </label>
+    <br>
+    <br>
+
+
+    <button type="submit">작성하기</button>
+</form>
+</body>
+</html>

@@ -1,0 +1,23 @@
+.container{
+    display: flex;
+    width: 100vw;
+}
+.paper{
+    border-radius: 10px;
+    margin: 40px 0px 0px 33px;
+    width: 24vw;
+    height: 79vh;
+    background-color: #fff;
+    display: block;
+    overflow: hidden;
+}
+.category{
+    width: 100%;
+    height: fit-content;
+    border-bottom:3px solid #d9d9d9;
+}
+.title{
+    text-align: center;
+    margin: auto;
+    padding: 10px;
+}

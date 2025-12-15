@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>config</title>
+</head>
+<body>
+
+<form th:action="@{/todo/{id}/config(id=${todo.id})}" method="post">
+    <label>
+        <p>할일을 입력</p>
+        <input name="title" th:value="${todo.title}">
+    </label>
+    <label>
+        <p>1~10까지 중요도를 설정</p>
+        <input name="importance" type="number" max="10" min="1" th:value="${todo.importance}">
+    </label>
+    <br>
+    <br>
+    <button type="submit">수정하기</button>
+</form>
+
+</body>
+</html>

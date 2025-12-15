@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+<ul>
+    <li>해야 하는 일: <p th:text="${todo.title}"></p></li>
+    <li>중요도: <p th:text="${todo.importance}"></p></li>
+    <li th:if="${todo.completed}">성취함</li>
+    <li th:if!="${todo.completed}">진행중</li>
+</ul>
+<br>
+<br>
+<a th:href="@{/todo/{id}/delete(id=${todo.id})}">삭제하기</a>
+<a th:href="@{/todo/{id}/config(id=${todo.id})}">수정하기</a>
+</body>
+</html>

@@ -1,0 +1,23 @@
+.memo{
+    width: 100%;
+    margin: auto;
+    height: 68vh;
+    resize: none;
+    border: 0;
+    border-top: 1px black solid;
+    border-bottom: 1px black solid;
+    white-space: pre-wrap; /* 줄바꿈 허용 */
+  word-break: break-word;
+
+}
+.save{
+    margin: 10px;
+    margin-left: 40%;
+    font-weight: bold;
+    padding: 5px;
+    height: 5vh;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}

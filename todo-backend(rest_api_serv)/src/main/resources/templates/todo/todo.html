@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>ToDo List</title>
+</head>
+<body>
+<h1>ToDo List</h1>
+
+<p th:if="${#lists.isEmpty(todoList)}">지정된 일이 없습니다</p>
+<div th:if="${!#lists.isEmpty(todoList)}">
+<ul th:each="todo:${todoList}">
+    <li th:text="${todo.title}"></li>
+    <li><a th:href="@{/todo/{id}(id = ${todo.id})}">자세히 보기</a></li>
+</ul>
+</div>
+<a th:href="@{/todo/write}">쓰기</a>
+
+</body>
+</html>
